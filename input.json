@@ -1,0 +1,241 @@
+{
+  "items": [
+      {
+      "objectId": "obj-016",
+      "value": {
+        "enabled": true,
+        "generalProperties": {
+          "name": "CHG0526966",
+          "description": "Deploy da Pipeline",
+          "maintenanceType": "PLANNED",
+          "suppression": "DONT_DETECT_PROBLEMS",
+          "disableSyntheticMonitorExecution": false
+        },
+        "schedule": {
+          "scheduleType": "ONCE",
+          "onceRecurrence": {
+            "startTime": "2026-04-16T18:50:05",
+            "endTime": "2026-04-16T21:50:05",
+            "timeZone": "America/Sao_Paulo"
+          }
+        },
+        "filters": [
+          {
+            "entityTags": [
+              "[tag]valor da tag"
+            ],
+            "managementZones": []
+          }
+        ]
+      }
+    },
+    {
+      "objectId": "obj-004",
+      "value": {
+        "enabled": true,
+        "generalProperties": {
+          "name": "[RECORRENTE] - DIARIO 00h-06h",
+          "maintenanceType": "PLANNED",
+          "suppression": "DONT_DETECT_PROBLEMS",
+          "disableSyntheticMonitorExecution": false
+        },
+        "schedule": {
+          "scheduleType": "DAILY",
+          "dailyRecurrence": {
+            "timeWindow": {
+              "startTime": "00:00:00",
+              "endTime": "06:00:00",
+              "timeZone": "America/Sao_Paulo"
+            },
+            "recurrenceRange": {
+              "scheduleStartDate": "2024-04-02",
+              "scheduleEndDate": "2034-04-03"
+            }
+          }
+        },
+        "filters": [
+          {
+            "entityTags": ["Monitoring:tag de exemplo"],
+            "managementZones": []
+          }
+        ]
+      }
+    },  {
+      "objectId": "obj-001",
+      "value": {
+        "enabled": true,
+        "generalProperties": {
+          "name": "CHG0600001",
+          "description": "Deploy backend produção",
+          "maintenanceType": "PLANNED",
+          "suppression": "DONT_DETECT_PROBLEMS",
+          "disableSyntheticMonitorExecution": false
+        },
+        "schedule": {
+          "scheduleType": "ONCE",
+          "onceRecurrence": {
+            "startTime": "2027-01-10T22:00:00",
+            "endTime": "2027-01-11T02:00:00",
+            "timeZone": "America/Sao_Paulo"
+          }
+        },
+        "filters": [
+          {
+            "entityTags": ["[Kubernetes]app:payment-api"],
+            "managementZones": []
+          }
+        ]
+      }
+    },
+    {
+      "objectId": "obj-002",
+      "value": {
+        "enabled": false,
+        "generalProperties": {
+          "name": "CHG0599999",
+          "description": "Manutenção banco legado",
+          "maintenanceType": "PLANNED",
+          "suppression": "DETECT_PROBLEMS_AND_ALERT",
+          "disableSyntheticMonitorExecution": true
+        },
+        "schedule": {
+          "scheduleType": "ONCE",
+          "onceRecurrence": {
+            "startTime": "2023-08-15T01:00:00",
+            "endTime": "2023-08-15T03:30:00",
+            "timeZone": "America/Sao_Paulo"
+          }
+        },
+        "filters": [
+          {
+            "entityTags": ["Database:LegacyDB"],
+            "managementZones": []
+          }
+        ]
+      }
+    },
+    {
+      "objectId": "obj-003",
+      "value": {
+        "enabled": true,
+        "generalProperties": {
+          "name": "[RECORRENTE] - API Gateway",
+          "maintenanceType": "PLANNED",
+          "suppression": "DONT_DETECT_PROBLEMS",
+          "disableSyntheticMonitorExecution": false
+        },
+        "schedule": {
+          "scheduleType": "DAILY",
+          "dailyRecurrence": {
+            "timeWindow": {
+              "startTime": "02:00:00",
+              "endTime": "04:00:00",
+              "timeZone": "America/Sao_Paulo"
+            },
+            "recurrenceRange": {
+              "scheduleStartDate": "2025-01-01",
+              "scheduleEndDate": "2028-01-01"
+            }
+          }
+        },
+        "filters": [
+          {
+            "entityTags": ["Service:api-gateway"],
+            "managementZones": []
+          }
+        ]
+      }
+    },
+    {
+      "objectId": "obj-004",
+      "value": {
+        "enabled": true,
+        "generalProperties": {
+          "name": "[RECORRENTE] - Batch Noturno",
+          "maintenanceType": "PLANNED",
+          "suppression": "DETECT_PROBLEMS_AND_ALERT",
+          "disableSyntheticMonitorExecution": false
+        },
+        "schedule": {
+          "scheduleType": "DAILY",
+          "dailyRecurrence": {
+            "timeWindow": {
+              "startTime": "23:00:00",
+              "endTime": "23:59:59",
+              "timeZone": "America/Sao_Paulo"
+            },
+            "recurrenceRange": {
+              "scheduleStartDate": "2022-01-01",
+              "scheduleEndDate": "2023-01-01"
+            }
+          }
+        },
+        "filters": [
+          {
+            "entityTags": ["Batch:night-process"],
+            "managementZones": []
+          }
+        ]
+      }
+    },
+    {
+      "objectId": "obj-005",
+      "value": {
+        "enabled": true,
+        "generalProperties": {
+          "name": "CHG0700002",
+          "description": "Upgrade cluster Kubernetes",
+          "maintenanceType": "PLANNED",
+          "suppression": "DONT_DETECT_PROBLEMS",
+          "disableSyntheticMonitorExecution": false
+        },
+        "schedule": {
+          "scheduleType": "ONCE",
+          "onceRecurrence": {
+            "startTime": "2026-12-20T18:00:00",
+            "endTime": "2026-12-20T23:00:00",
+            "timeZone": "America/Sao_Paulo"
+          }
+        },
+        "filters": [
+          {
+            "entityTags": ["[Kubernetes]cluster:prod-cluster"],
+            "managementZones": []
+          }
+        ]
+      }
+    },
+    {
+      "objectId": "obj-006",
+      "value": {
+        "enabled": false,
+        "generalProperties": {
+          "name": "[RECORRENTE] - Monitoramento Fix",
+          "maintenanceType": "PLANNED",
+          "suppression": "DONT_DETECT_PROBLEMS",
+          "disableSyntheticMonitorExecution": true
+        },
+        "schedule": {
+          "scheduleType": "DAILY",
+          "dailyRecurrence": {
+            "timeWindow": {
+              "startTime": "10:00:00",
+              "endTime": "12:00:00",
+              "timeZone": "America/Sao_Paulo"
+            },
+            "recurrenceRange": {
+              "scheduleStartDate": "2026-06-01",
+              "scheduleEndDate": "2030-06-01"
+            }
+          }
+        },
+        "filters": [
+          {
+            "entityTags": ["Monitoring:FixTool"],
+            "managementZones": []
+          }
+        ]
+      }
+    }
+  ]
+}
